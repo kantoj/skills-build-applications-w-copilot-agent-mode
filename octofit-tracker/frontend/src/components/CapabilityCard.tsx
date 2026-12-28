@@ -12,7 +12,7 @@ type Props = {
 
 export function CapabilityCard({ title, description, path, dataKey, emptyText, renderItem }: Props) {
   const [loading, setLoading] = useState(true);
-  const [error, setError] = useState('');
+  const [error, setError]  = useState('');
   const [items, setItems] = useState<Record<string, unknown>[] | null>(null);
 
   useEffect(() => {

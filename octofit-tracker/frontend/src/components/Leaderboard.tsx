@@ -4,7 +4,7 @@ export default function Leaderboard() {
     title="Leaderboard"
     description="Compare team point totals."
     path="/api/leaderboard"
-    dataKey="leaderboard"
+    dataKey ="leaderboard"
     emptyText="No leaderboard scores available."
     renderItem={(entry) => `#${String(entry.rank ?? '')} ${String(entry.teamName ?? 'Team')} - ${String(entry.totalPoints ?? 0)} points`}
   />;

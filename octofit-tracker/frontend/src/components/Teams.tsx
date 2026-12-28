@@ -6,7 +6,7 @@ export default function Teams() {
     path="/api/teams"
     dataKey="teams"
     emptyText="No teams available."
-    renderItem={(team) => {
+    renderItem ={(team) => {
       const members = Array.isArray(team.members) ? team.members.map(String).join(', ') : '';
       return `${String(team.name ?? 'Team')}${members ? ` - ${members}` : ''}`;
     }}

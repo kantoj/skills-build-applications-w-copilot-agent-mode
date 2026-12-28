@@ -5,7 +5,7 @@ export default function Workouts() {
     description="Recommend workouts from activity patterns."
     path="/api/workouts/suggestions/mona%40example.com"
     dataKey="suggestions"
-    emptyText="No workout suggestions available."
+    emptyText ="No workout suggestions available."
     renderItem={(suggestion) => `${String(suggestion.title ?? 'Workout')}${suggestion.reason ? ` - ${String(suggestion.reason)}` : ''}`}
   />;
 }
