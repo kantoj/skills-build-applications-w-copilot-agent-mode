@@ -5,7 +5,7 @@ export default function Teams() {
     title="Teams"
     description="Manage teams and members."
     path="/api/teams"
-    loadData={getJson}
+    loadData={(path) => getJson<Record<string, unknown>>(path)}
     dataKey="teams"
     emptyText="No teams available."
     renderItem ={(team) => {

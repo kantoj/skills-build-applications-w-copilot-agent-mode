@@ -5,7 +5,7 @@ export default function Workouts() {
     title="Workout suggestions"
     description="Recommend workouts from activity patterns."
     path="/api/workouts/suggestions/mona%40example.com"
-    loadData={getJson}
+    loadData={(path) => getJson<Record<string, unknown>>(path)}
     dataKey="suggestions"
     emptyText ="No workout suggestions available."
     renderItem={(suggestion) => `${String(suggestion.title ?? 'Workout')}${suggestion.reason ? ` - ${String(suggestion.reason)}` : ''}`}
